@@ -1,59 +1,57 @@
-Estruturas de Dados II: Árvores e Grafos (UTFPR)
+# Estruturas de Dados II: Árvores e Grafos (UTFPR)
 
-📖 Sobre
+![UTFPR Logo](https://raw.githubusercontent.com/utfpr-students/assets/main/utfpr-logo-white.png)
 
-Este repositório reúne códigos, implementações e anotações da disciplina de Árvores e Grafos do curso de Ciência da Computação da UTFPR, ministrada pelo professor Evandro Pezzini.
+## 📖 Sobre
+
+Este repositório reúne códigos, implementações e anotações da disciplina de Árvores e Grafos do curso de **Ciência da Computação da UTFPR**, ministrada pelo professor **Evandro Pezzini**.
 
 O objetivo é servir como um recurso de estudo e consulta, cobrindo as principais estruturas de dados não-lineares e seus algoritmos.
 
-📚 Conteúdo Programático
+## 📚 Conteúdo Programático
 
-🌳 Árvores
+### 🌳 Árvores
+* **Conceitos Fundamentais:** Definições, terminologias e representações.
+* **Percursos:** Pré-ordem, em-ordem, pós-ordem e em largura.
+* **Árvores Binárias de Busca (BST):** Operações de inserção, remoção e busca.
+* **Árvores Balanceadas:** Conceitos e operações em árvores AVL.
+* **Heaps (Montículos):** Max-Heap, Min-Heap e suas aplicações (ex: Heap Sort).
 
-    Conceitos Fundamentais: Definições, terminologias e representações.
+### 📊 Grafos
+* **Conceitos Fundamentais:** Grafos direcionados, não-direcionados e ponderados.
+* **Representações:** Matriz e Lista de Adjacência.
+* **Algoritmos de Percurso:** Busca em Largura (BFS) e Busca em Profundidade (DFS).
+* **Algoritmos Fundamentais:**
+    * **Árvore Geradora Mínima (MST):** Algoritmos de Prim e Kruskal.
+    * **Caminhos Mínimos:** Algoritmo de Dijkstra.
+    * **Ordenação Topológica.**
 
-    Percursos: Pré-ordem, em-ordem, pós-ordem e em largura.
+## 💻 Ferramentas e Linguagem
 
-    Árvores Binárias de Busca (BST): Operações de inserção, remoção e busca.
+* **Linguagem Principal:** `C`
+* **IDE/Editor:** `VS Code`
 
-    Árvores Balanceadas: Conceitos e operações em árvores AVL.
+## 📂 Estrutura do Repositório
 
-    Heaps (Montículos): Max-Heap, Min-Heap e suas aplicações (ex: Heap Sort).
+A organização dos arquivos e pastas segue a seguinte estrutura:
 
-📊 Grafos
+```
+/
+├── 📂 Implementacoes/
+│   ├── 🌳 Arvores/          # Códigos de Árvores (BST, AVL, Heap, etc.)
+│   └── 📊 Grafos/           # Códigos de Grafos (BFS, DFS, Dijkstra, etc.)
+│
+├── 💻 Trabalhos_e_Projetos/ # Resolução dos trabalhos práticos da disciplina
+│
+├── 📝 Anotacoes_de_Aula/    # Notas, resumos e materiais de apoio
+│
+└── 📄 README.md              # Este arquivo de apresentação
+```
 
-    Conceitos Fundamentais: Grafos direcionados, não-direcionados e ponderados.
+## 🤝 Como Contribuir
 
-    Representações: Matriz e Lista de Adjacência.
+Sinta-se à vontade para abrir uma **Issue** para relatar erros ou sugerir melhorias. Pull Requests com correções ou novas implementações também são bem-vindos!
 
-    Algoritmos de Percurso: Busca em Largura (BFS) e Busca em Profundidade (DFS).
+## 📜 Licença
 
-    Algoritmos Fundamentais:
-
-        Árvore Geradora Mínima (MST): Algoritmos de Prim e Kruskal.
-
-        Caminhos Mínimos: Algoritmo de Dijkstra.
-
-        Ordenação Topológica.
-
-💻 Ferramentas e Linguagem
-
-    Linguagem Principal: [Adicionar a linguagem, ex: C++]
-
-    IDE/Editor: [Adicionar o ambiente, ex: VS Code]
-
-📂 Estrutura do Repositório
-
-´´´
-├── Anotacoes_de_Aula/      # Anotações pessoais em Markdown ou PDF
-├── Implementacoes/           # Códigos desenvolvidos em aula ou como estudo
-│   ├── Arvores/              # Implementações de estruturas de árvores
-│   └── Grafos/               # Implementações de estruturas e algoritmos de grafos
-├── Trabalhos_e_Projetos/     # Códigos e relatórios dos trabalhos avaliativos
-│   ├── Trabalho_1/
-│   └── Trabalho_2/
-└── README.md                 # Este arquivo
-´´´
-🤝 Como Contribuir
-
-Sinta-se à vontade para abrir uma Issue para relatar erros ou sugerir melhorias. Pull Requests com correções ou novas implementações também são bem-vindos!
+Este projeto é distribuído sob a licença [MIT](LICENSE).

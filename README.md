@@ -1,6 +1,6 @@
 # Estruturas de Dados II: Árvores e Grafos (UTFPR)
 
-![UTFPR Logo](https://raw.githubusercontent.com/utfpr-students/assets/main/utfpr-logo-white.png)
+!http://googleusercontent.com/image_collection/image_retrieval/12073243536562898691_0 !http://googleusercontent.com/image_collection/image_retrieval/18421112049373887727_0
 
 ## 📖 Sobre
 

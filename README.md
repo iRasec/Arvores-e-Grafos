@@ -1,7 +1,5 @@
 # Estruturas de Dados II: Árvores e Grafos (UTFPR)
 
-!http://googleusercontent.com/image_collection/image_retrieval/12073243536562898691_0 !http://googleusercontent.com/image_collection/image_retrieval/18421112049373887727_0
-
 ## 📖 Sobre
 
 Este repositório reúne códigos, implementações e anotações da disciplina de Árvores e Grafos do curso de **Ciência da Computação da UTFPR**, ministrada pelo professor **Evandro Pezzini**.
